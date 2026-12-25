@@ -78,11 +78,11 @@ edition the same screens show a short description of what Pro adds.
 
 ## Data, security and legal
 
-- **Privacy Policy** — https://muskeinsingh.github.io/evergreen-legal/privacy.html
-- **Terms of Service / EULA** — https://muskeinsingh.github.io/evergreen-legal/terms.html
-- **Data Processing Addendum** — https://muskeinsingh.github.io/evergreen-legal/dpa.html
-- **Security Policy** — https://muskeinsingh.github.io/evergreen-legal/security.html
-- **Support** — https://muskeinsingh.github.io/evergreen-legal/support.html
+- **Privacy Policy** — [privacy.html](privacy.html)
+- **Terms of Service / EULA** — [terms.html](terms.html)
+- **Data Processing Addendum** — [dpa.html](dpa.html)
+- **Security Policy** — [security.html](security.html)
+- **Support** — [support.html](support.html)
 
 ## Support
 
