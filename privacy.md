@@ -55,7 +55,7 @@ the customer is the Data Fiduciary and Muskein Singh Ratra acts as a Data Proces
 personal data only to provide the App on the customer's instructions. We apply reasonable
 security safeguards as described in Section 6, do not sell data or make it available to
 third-party advertisers, and assist the customer with data-principal requests and breach
-notifications. Data principals may contact our Grievance Officer at muskeinsingh93@gmail.com,
+notifications. Data principals may contact our Grievance Officer at support@evergreendocs.dev,
 K221, Assetz Marq, Kannamangala, Bangalore, Karnataka 560067, India.
 
 ## 4. Sharing
@@ -70,7 +70,7 @@ site data beyond what is necessary to provide support when you contact us.
 - Forge SQL tables and app settings are scoped to your installation and are deleted by Atlassian
   when the App is uninstalled, in accordance with Forge platform behaviour.
 - Hidden content properties written by the App may remain on pages after uninstall until removed;
-  contact muskeinsingh93@gmail.com if you need guidance on removing them.
+  contact support@evergreendocs.dev if you need guidance on removing them.
 - Operational logs are retained per Atlassian Forge logging retention.
 - AI prompts/responses are not stored by the App; only aggregate monthly usage counters remain.
 
@@ -85,7 +85,7 @@ See the Marketplace Privacy & Security tab for details.
 
 You can access, export, correct or delete App data through your Atlassian site
 administration (policies, content properties, Forge SQL via the App's Control Center exports and
-uninstall/reinstall). For requests or questions, contact muskeinsingh93@gmail.com. EU/UK individuals may
+uninstall/reinstall). For requests or questions, contact support@evergreendocs.dev. EU/UK individuals may
 also lodge a complaint with their supervisory authority.
 
 ## 8. International transfers
@@ -100,6 +100,6 @@ date and, where required, notified to the Marketplace listing.
 
 ## 10. Contact
 
-Muskein Singh Ratra, K221, Assetz Marq, Kannamangala, Bangalore, Karnataka 560067, India — muskeinsingh93@gmail.com — muskeinsingh93@gmail.com.
+Muskein Singh Ratra, K221, Assetz Marq, Kannamangala, Bangalore, Karnataka 560067, India — support@evergreendocs.dev.
 
-**Grievance Officer (India):** Muskein Singh Ratra, muskeinsingh93@gmail.com, K221, Assetz Marq, Kannamangala, Bangalore, Karnataka 560067, India.
+**Grievance Officer (India):** Muskein Singh Ratra, support@evergreendocs.dev, K221, Assetz Marq, Kannamangala, Bangalore, Karnataka 560067, India.

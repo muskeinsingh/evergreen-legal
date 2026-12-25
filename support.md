@@ -4,9 +4,9 @@
 
 ## Contact
 
-- **Support email:** muskeinsingh93@gmail.com
-- **Security / vulnerability reports:** muskeinsingh93@gmail.com
-- **Privacy / data requests (including DPDP Act 2023 grievances):** muskeinsingh93@gmail.com
+- **Support email:** support@evergreendocs.dev
+- **Security / vulnerability reports:** support@evergreendocs.dev
+- **Privacy / data requests (including DPDP Act 2023 grievances):** support@evergreendocs.dev
 - **Provider:** Muskein Singh Ratra, K221, Assetz Marq, Kannamangala, Bangalore, Karnataka 560067, India
 
 ## Response times

@@ -77,4 +77,4 @@ mandatory consumer protections.
 
 We may update these Terms by posting a revised version on the Marketplace listing or our website
 with a new effective date. Material changes will be notified where required. Contact:
-Muskein Singh Ratra, K221, Assetz Marq, Kannamangala, Bangalore, Karnataka 560067, India, muskeinsingh93@gmail.com.
+Muskein Singh Ratra, K221, Assetz Marq, Kannamangala, Bangalore, Karnataka 560067, India, support@evergreendocs.dev.

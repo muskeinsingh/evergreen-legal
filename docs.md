@@ -86,7 +86,7 @@ edition the same screens show a short description of what Pro adds.
 
 ## Support
 
-Email **muskeinsingh93@gmail.com**. Pro: target first response within 2 business days. Standard:
+Email **support@evergreendocs.dev**. Pro: target first response within 2 business days. Standard:
 best-effort. Please include your site URL, whether the app is installed in Confluence, Jira or
 both, the Confluence page ID or space key, and the error message. Do not send page content,
 passwords or webhook secrets.

@@ -4,7 +4,7 @@
 
 ## Reporting a security issue
 
-Email **muskeinsingh93@gmail.com** with:
+Email **support@evergreendocs.dev** with:
 - the affected component (Confluence app, Jira app, VCS webhook, Rovo agent, or AI features),
 - steps to reproduce and impact,
 - your contact details for follow-up.
